@@ -15,7 +15,7 @@ You cannot send the entire codebase (which might be 20GB or more) to the model.
 There is a strict "budget" (e.g., 4000, 8000 tokens, or similar).
 
 ### 0.2. The Problem: Hallucinations and Shallow Context
-Current tools often use **"Naive Context"** - they simply grab the 50 lines of code above and below your cursor.
+Current tools often use **"Naive Context"** - they simply grab the 50 lines of code above and below your cursor (or similar approaches).
 *   **The Issue:** Code is deeply interconnected. For example, if we look at a function `calculateTax()`,
                    the logic might be simple, but it could rely on a constant `TAX_RATE` defined in a config file 10 folders away.
 *   **The Consequence:** Without visibility into this file, the AI may **hallucinate** the missing parameters 
@@ -117,13 +117,13 @@ This project is heavily inspired by my current **Software Engineering Internship
 specifically within the **AI Assistant - Code Completion** team.
 
 *   **The Vision:** While this repository would contain the standalone "HPC Engine" (for the course grade),
-                    my goal for my Bachelor's Thesis would be to integrate this engine into a real IDE Plugin.
+                    my goal for my Bachelor's Thesis would be to integrate this engine into the real-world IDE environment.
 *   **The Thesis Plan:**
     *   **Integration:** I plan to connect this Rust engine to the IntelliJ Platform. The IDE (Kotlin)
                          will handle the UI and identification of candidate code ranges, while the Rust program will act
                          as a background process to calculate the heavy graph math.
-    *   **The "Gold Question ⭐":** Another interesting thing to note: I want to research **Optimal Traversal Depth**. How deep do we need to
-                                    look in the call graph (1-5-10 layers?) to stop AI hallucinations (specifically) in clean-code
+    *   **The "Gold Question ⭐":** Another interesting thing to note - I want to research **Optimal Traversal Depth**. How deep do we need to
+                                    look in the call graph (1, 5, or 10 layers?) to stop AI hallucinations, specifically in clean-code
                                     architectures? This is a really important question, and could be a great candidate for deeper research.
                                     If there is really a "gold standard" answer, it could greatly improve the current approaches.
 *   **Scope Flexibility:**
@@ -131,8 +131,8 @@ specifically within the **AI Assistant - Code Completion** team.
                       experiments show promising results, we can conduct an A/B test to compare it
                       against the current production logic.
     *   *Scenario B:* If the proposal is not approved, or I do not have access to the codebase by the time of my thesis,
-                      I will probably build a standalone plugin for IntelliJ Community Edition (Open Source)
-                      and use open-source projects (like OkHttp) as the data for my experiments.
+                      I will probably build a standalone prototype for IntelliJ Community Edition (Open Source)
+                      and use some open-source projects (like OkHttp) as the data for my experiments.
 
 > **Disclaimer:** The specific algorithms (Personalized PageRank) are a starting hypothesis.
 > Depending on the experimental results during the thesis phase, I might adapt the approach,
