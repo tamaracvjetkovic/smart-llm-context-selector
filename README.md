@@ -64,7 +64,7 @@ and the main application **Optimization Engine (Rust)**.
 
 ### 2.2. Rust Implementation (The HPC Engine)
 This is the core of the project where the high-performance logic resides.
-*   **Sequential Version:** A standard, single-threaded version of the graph traversal (using PageRank or BFS)
+*   **Sequential Version:** A standard, single-threaded version of the graph traversal (using Personalized PageRank or BFS)
                             to serve as a baseline for measuring how much speedup the parallel version achieves. 
 *   **Parallel Version:** Uses the `Rayon` library to parallelize the graph processing. 
                           The nodes are split into smaller groups and processed at the same time across
@@ -134,7 +134,7 @@ specifically within the **AI Assistant - Code Completion** team.
                       I will probably build a standalone plugin for IntelliJ Community Edition (Open Source)
                       and use open-source projects (like OkHttp) as the data for my experiments.
 
-> **Disclaimer:** The specific algorithms (PageRank) are a starting hypothesis.
+> **Disclaimer:** The specific algorithms (Personalized PageRank) are a starting hypothesis.
 > Depending on the experimental results during the thesis phase, I might adapt the approach,
 > algorithms, or data structures if alternative methods prove to provide better context or performance.
 > 
