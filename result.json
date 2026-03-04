@@ -1,0 +1,196 @@
+{
+  "run_id": "run_1",
+  "algo": "ppr",
+  "mode": "sequential",
+  "threads": 1,
+  "entry_nodes": [
+    "org.apache.kafka.clients.MetadataSnapshot#partitionMetadata/1"
+  ],
+  "max_depth": 3,
+  "node_count": 24029,
+  "edge_count": 17594,
+  "bfs_visited": 23,
+  "budget_lines": 400,
+  "used_lines": 398,
+  "timings_us": {
+    "load_us": 19633,
+    "build_us": 13163,
+    "bfs_us": 16,
+    "rank_us": 52,
+    "pack_us": 6,
+    "total_us": 33166
+  },
+  "selected": [
+    {
+      "node_id": "org.apache.kafka.clients.MetadataSnapshot#partitionMetadata/1",
+      "file": "kafka/clients/src/main/java/org/apache/kafka/clients/MetadataSnapshot.java",
+      "start_line": 104,
+      "end_line": 106,
+      "depth": 0,
+      "score": 0.23913524812009546,
+      "lines": 3
+    },
+    {
+      "node_id": "org.apache.kafka.clients.Metadata#updateLatestMetadata/4",
+      "file": "kafka/clients/src/main/java/org/apache/kafka/clients/Metadata.java",
+      "start_line": 557,
+      "end_line": 602,
+      "depth": 1,
+      "score": 0.14980588702743736,
+      "lines": 46
+    },
+    {
+      "node_id": "org.apache.kafka.clients.Metadata#currentLeader/1",
+      "file": "kafka/clients/src/main/java/org/apache/kafka/clients/Metadata.java",
+      "start_line": 295,
+      "end_line": 304,
+      "depth": 2,
+      "score": 0.11611343511548225,
+      "lines": 10
+    },
+    {
+      "node_id": "org.apache.kafka.clients.Metadata#partitionMetadataIfCurrent/1",
+      "file": "kafka/clients/src/main/java/org/apache/kafka/clients/Metadata.java",
+      "start_line": 276,
+      "end_line": 286,
+      "depth": 1,
+      "score": 0.10985657206589407,
+      "lines": 11
+    },
+    {
+      "node_id": "org.apache.kafka.clients.Metadata#handleMetadataResponse/3",
+      "file": "kafka/clients/src/main/java/org/apache/kafka/clients/Metadata.java",
+      "start_line": 486,
+      "end_line": 551,
+      "depth": 2,
+      "score": 0.09962126062995194,
+      "lines": 66
+    },
+    {
+      "node_id": "org.apache.kafka.common.requests.PartitionMetadata#withoutLeaderEpoch/0",
+      "file": "kafka/clients/src/main/java/org/apache/kafka/common/requests/MetadataResponse.java",
+      "start_line": 410,
+      "end_line": 418,
+      "depth": 2,
+      "score": 0.042445879040251336,
+      "lines": 9
+    },
+    {
+      "node_id": "org.apache.kafka.clients.Metadata#requestUpdate/1",
+      "file": "kafka/clients/src/main/java/org/apache/kafka/clients/Metadata.java",
+      "start_line": 200,
+      "end_line": 206,
+      "depth": 3,
+      "score": 0.040676144478145444,
+      "lines": 7
+    },
+    {
+      "node_id": "org.apache.kafka.clients.consumer.internals.AbstractFetch#handleFetchSuccess/3",
+      "file": "kafka/clients/src/main/java/org/apache/kafka/clients/consumer/internals/AbstractFetch.java",
+      "start_line": 151,
+      "end_line": 257,
+      "depth": 3,
+      "score": 0.019876396891341963,
+      "lines": 107
+    },
+    {
+      "node_id": "org.apache.kafka.clients.consumer.internals.ShareConsumeRequestManager#isLeaderKnownToHaveChanged/2",
+      "file": "kafka/clients/src/main/java/org/apache/kafka/clients/consumer/internals/ShareConsumeRequestManager.java",
+      "start_line": 752,
+      "end_line": 765,
+      "depth": 3,
+      "score": 0.01951725462499572,
+      "lines": 14
+    },
+    {
+      "node_id": "org.apache.kafka.clients.consumer.internals.OffsetFetcher#groupListOffsetRequests/2",
+      "file": "kafka/clients/src/main/java/org/apache/kafka/clients/consumer/internals/OffsetFetcher.java",
+      "start_line": 383,
+      "end_line": 417,
+      "depth": 3,
+      "score": 0.01398744234229913,
+      "lines": 35
+    },
+    {
+      "node_id": "org.apache.kafka.clients.consumer.internals.OffsetsRequestManager#groupListOffsetRequests/2",
+      "file": "kafka/clients/src/main/java/org/apache/kafka/clients/consumer/internals/OffsetsRequestManager.java",
+      "start_line": 892,
+      "end_line": 914,
+      "depth": 3,
+      "score": 0.01398744234229913,
+      "lines": 23
+    },
+    {
+      "node_id": "org.apache.kafka.clients.Metadata#update/4",
+      "file": "kafka/clients/src/main/java/org/apache/kafka/clients/Metadata.java",
+      "start_line": 337,
+      "end_line": 370,
+      "depth": 3,
+      "score": 0.012095975633064901,
+      "lines": 34
+    },
+    {
+      "node_id": "org.apache.kafka.common.requests.MetadataResponse#brokersById/0",
+      "file": "kafka/clients/src/main/java/org/apache/kafka/common/requests/MetadataResponse.java",
+      "start_line": 233,
+      "end_line": 235,
+      "depth": 3,
+      "score": 0.012095975633064901,
+      "lines": 3
+    },
+    {
+      "node_id": "org.apache.kafka.common.requests.MetadataResponse#hasReliableLeaderEpochs/0",
+      "file": "kafka/clients/src/main/java/org/apache/kafka/common/requests/MetadataResponse.java",
+      "start_line": 269,
+      "end_line": 271,
+      "depth": 3,
+      "score": 0.012095975633064901,
+      "lines": 3
+    },
+    {
+      "node_id": "org.apache.kafka.common.requests.MetadataResponse#topicMetadata/0",
+      "file": "kafka/clients/src/main/java/org/apache/kafka/common/requests/MetadataResponse.java",
+      "start_line": 241,
+      "end_line": 243,
+      "depth": 3,
+      "score": 0.012095975633064901,
+      "lines": 3
+    },
+    {
+      "node_id": "org.apache.kafka.common.requests.TopicMetadata#partitionMetadata/0",
+      "file": "kafka/clients/src/main/java/org/apache/kafka/common/requests/MetadataResponse.java",
+      "start_line": 333,
+      "end_line": 335,
+      "depth": 3,
+      "score": 0.012095975633064901,
+      "lines": 3
+    },
+    {
+      "node_id": "org.apache.kafka.clients.consumer.internals.OffsetFetcherUtils#resetPositionIfNeeded/3",
+      "file": "kafka/clients/src/main/java/org/apache/kafka/clients/consumer/internals/OffsetFetcherUtils.java",
+      "start_line": 406,
+      "end_line": 414,
+      "depth": 3,
+      "score": 0.008224729809658477,
+      "lines": 9
+    },
+    {
+      "node_id": "org.apache.kafka.clients.consumer.internals.PositionsValidator#validatePositionsOnMetadataChange/1",
+      "file": "kafka/clients/src/main/java/org/apache/kafka/clients/consumer/internals/PositionsValidator.java",
+      "start_line": 92,
+      "end_line": 100,
+      "depth": 3,
+      "score": 0.008224729809658477,
+      "lines": 9
+    },
+    {
+      "node_id": "org.apache.kafka.streams.kstream.internals.KStreamImpl#flatMap/1",
+      "file": "kafka/streams/src/main/java/org/apache/kafka/streams/kstream/internals/KStreamImpl.java",
+      "start_line": 314,
+      "end_line": 316,
+      "depth": 3,
+      "score": 0.008224729809658477,
+      "lines": 3
+    }
+  ]
+}

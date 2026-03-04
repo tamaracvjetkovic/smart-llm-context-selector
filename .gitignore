@@ -1,0 +1,21 @@
+# JetBrains IDE
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.env/
+
+# Rust
+target/
+Cargo.lock
+
+# OS files
+.DS_Store
+Thumbs.db
+
+

@@ -1,0 +1,17 @@
+{
+  "entry_nodes": [
+    "org.apache.kafka.clients.MetadataSnapshot#partitionMetadata/1"
+  ],
+  "max_depth": 3,
+  "budget": {
+    "type": "lines",
+    "max": 400
+  },
+  "execution": {
+    "mode": "sequential",
+    "threads": 1
+  },
+  "experiment": {
+    "run_id": "run_1"
+  }
+}
